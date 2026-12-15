@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Pilot Staffing: Size Reviewer Cover</title>
+<meta name="description" content="Use a fictional AI pilot staffing exercise to calculate review capacity, assign backup coverage and decide whether the proposed intake is workable.">
+<style>
+:root{color-scheme:light;--text:#17242b;--muted:#42555d;--primary:#134c51;--paper:#fbfcfa;--line:#cbd9d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1.04rem/1.65 system-ui,sans-serif}
+article{max-width:48rem;margin:auto;padding:3rem clamp(1.15rem,4vw,2.7rem)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.55rem);margin:0 0 .4em}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:1.6em 0 .45em}
+h1+p{color:var(--muted);font-size:.92em}
+a{color:var(--primary);text-underline-offset:.18em}
+ol,ul{padding-left:1.45em}li{margin-bottom:.55em}
+table{width:100%;border-collapse:collapse;font-size:.92em;margin:1.3em 0}
+th,td{text-align:left;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:#e8f2ed}code,pre{font:0.91rem/1.5 ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #8a5516;outline-offset:3px}
+@media(max-width:370px){article{padding-inline:.75rem}th,td{padding:.35rem}}
+
+.hero{background:#e8f2ed;border:1px solid var(--line);border-radius:1rem;padding:clamp(1.05rem,3vw,2rem)}
+.hero p:last-child{margin-bottom:0}
+.panel{padding:.1rem clamp(.8rem,2vw,1.3rem) 1rem;margin:2rem 0;border-radius:.75rem}
+.takeaways{border:1px solid var(--line);border-inline-start:.35rem solid var(--primary);background:#eff6f3}
+.action{border:1px solid var(--line);background:#e2eeed}
+.panel h2{margin-top:1rem}
+thead th{border-bottom:2px solid var(--primary)}
+</style>
+<link rel="canonical" href="https://ai-implementation-project-plan.onrender.com/ai-pilot-staffing/">
+</head>
+<body>
+<main><article>
+<header class="hero">
+<h1>AI Pilot Staffing: Size Reviewer Cover</h1>
+<p>Published by <a href="https://paloren.ai">Paloren</a></p>
+<p>AI pilot staffing starts with the work people will still have to do after a model takes the first pass. Estimate that work and identify the backup before the pilot opens. A fictional service desk needs to decide whether to admit forty or sixty cases during its first shift.</p>
+<p>If you're estimating the human review time in a pilot, Paloren describes <a href="https://paloren.ai">its strategy and advisory work</a> on its site.</p>
+</header>
+<h2>Count the review tasks separately</h2>
+<p>Begin by reading several sample items from first display through final decision. Time the cases the primary reviewer can complete using the evidence on screen. Separately time cases where they have to look up an underlying record or ask a supervisor. Record the assumptions about which cases fall into each bucket so the staffing estimate can change after the pilot.</p>
+<p>A reviewer who spends two minutes checking a routine summary may still spend seven on an exception. Verify what that seven minutes includes. If the person must wait for someone else to respond, distinguish active review from elapsed time. The coverage estimate uses active minutes. The launch criterion also needs a rule for how long a case can sit unresolved before the original workflow takes it back.</p>
+<h2>Apply the numbers to the service desk</h2>
+<p>In this fictional pilot, all incoming items receive human review. The previous day's practice mix is 80 percent routine and 20 percent exception. Two reviewers each have 120 minutes assigned to the pilot. They reserve 30 minutes each for a decision readback and escalations outside the case-level timings.</p>
+<table>
+<thead>
+<tr><th>Shift option</th><th>Routine review</th><th>Exception review</th><th>Total active minutes</th></tr>
+</thead>
+<tbody>
+<tr><td>Forty items</td><td>32 at 2 minutes each</td><td>8 at 7 minutes each</td><td>120</td></tr>
+<tr><td>Sixty items</td><td>48 at 2 minutes each</td><td>12 at 7 minutes each</td><td>180</td></tr>
+<tr><td>Sixty items with more exceptions</td><td>42 at 2 minutes each</td><td>18 at 7 minutes each</td><td>210</td></tr>
+</tbody>
+</table>
+<p>After the reserves, the usable staffing is 180 minutes. Sixty cases use all of it at the practice mix. The busier exception mix is thirty minutes over, so the owner starts with forty. At the same higher exception share, forty cases would require 28 routine reviews and 12 exception reviews. The total is 140 minutes. That leaves forty minutes to catch up if the timings prove optimistic.</p>
+<section class="panel takeaways">
+<h2>Make cover a named activity</h2>
+<p>Have both reviewers execute the same practice exception and locate the decision record. Ask the backup to take one unresolved practice item during a handover. They must be able to see the case evidence and record the disposition. If cover simply means a supervisor can answer questions in chat, the main review task still has no substitute. Keep the sixty-item option closed until a staffing check demonstrates sufficient cover at the higher exception mix.</p>
+<p>Choose an intake checkpoint in the shift. In this example the coordinator counts the first twenty items and reviews whether at least six are exceptions. If eight are exceptions, the observed mix is already higher than the planning case. The coordinator pauses further enrollment and asks the on-duty reviewer what remains queued. That check uses work in progress, so a group of fast completions cannot disguise the volume of difficult reviews.</p>
+</section>
+<section class="panel action">
+<h2>Write the shift decision</h2>
+<p>Give the pilot lead a single note with the case cap, reserve minutes and the review owner for each half of the shift. Add the time at which outstanding cases return to the original queue and the role authorized to pause intake. After the rehearsal, replace the example timings with observations from your team. Keep the previous estimate beside them so the staffing decision can be explained.</p>
+</section>
+<h2>About Paloren</h2>
+<p>Paloren offers <a href="https://paloren.ai">AI consulting and strategy</a>.</p>
+</article></main>
+</body>
+</html>
