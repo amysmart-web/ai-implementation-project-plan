@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Implementation Project Plan: Map Milestones</title>
+<meta name="description" content="Map milestones in a fictional AI implementation project plan so data access precedes evaluation, with a dependency table and a slip-recovery rule.">
+<link rel="canonical" href="https://ai-implementation-project-plan.onrender.com/ai-implementation-project-plan/">
+<style>
+:root{color-scheme:light;--text:#17242b;--muted:#42555d;--primary:#134c51;--paper:#fbfcfa;--line:#cbd9d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1.04rem/1.65 system-ui,sans-serif}
+article{max-width:48rem;margin:auto;padding:3rem clamp(1.15rem,4vw,2.7rem)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.55rem);margin:0 0 .4em}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:1.6em 0 .45em}
+h1+p{color:var(--muted);font-size:.92em}
+a{color:var(--primary);text-underline-offset:.18em}
+ol,ul{padding-left:1.45em}li{margin-bottom:.55em}
+table{width:100%;border-collapse:collapse;font-size:.92em;margin:1.3em 0}
+th,td{text-align:left;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:#e8f2ed}code,pre{font:0.91rem/1.5 ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #8a5516;outline-offset:3px}
+@media(max-width:370px){article{padding-inline:.75rem}th,td{padding:.35rem}}
+</style>
+
+</head>
+<body>
+<main><article>
+<h1>AI Implementation Project Plan: Map Milestones</h1>
+<p>Published by <a href="https://paloren.ai">Paloren</a></p>
+<p>An AI implementation project plan looks fine until two milestones fall on the wrong side of each other. You will take a fictional plan, draw the dependencies it left out, and add a rule for what happens when one date slips.</p>
+<p>If you're mapping milestones so each depends on a named predecessor, Paloren outlines <a href="https://paloren.ai">the AI delivery work it offers</a> on its site.</p>
+<h2>The plan as handed over</h2>
+<p>Invented for this exercise: a logistics firm is introducing a tool that classifies incoming delivery exceptions. The coordinator wrote the milestones as a flat list.</p>
+<pre><code>Mon  Kick-off
+Tue  Staff briefing
+Wed  Evaluation starts
+Thu  Sample data access granted
+Fri  Decision meeting on go or no-go</code></pre>
+<p>Read the middle of it. Evaluation starts on Wednesday, a day before the sample data arrives. A list gives every item the same weight, so the mistake does not stand out.</p>
+<h2>Draw the dependencies</h2>
+<p>Give each milestone a column called "needs first". Be strict: a dependency is something whose absence would make the milestone meaningless, not something that would be nice to have.</p>
+<table>
+<thead>
+<tr><th>Milestone</th><th>Needs first</th><th>If it slips</th></tr>
+</thead>
+<tbody>
+<tr><td>Kick-off</td><td>Sponsor confirmed</td><td>Everything moves</td></tr>
+<tr><td>Staff briefing</td><td>Kick-off</td><td>Briefing can run late with no knock-on effect</td></tr>
+<tr><td>Sample data access</td><td>Data owner sign-off</td><td>Evaluation cannot start</td></tr>
+<tr><td>Evaluation</td><td>Sample data access</td><td>Decision meeting cannot happen</td></tr>
+<tr><td>Decision meeting</td><td>Evaluation results</td><td>Go or no-go postponed</td></tr>
+</tbody>
+</table>
+<p>Now the contradiction is visible. Evaluation needs data access, so it must follow Thursday. The decision meeting on Friday would have only a few hours of results to look at.</p>
+<h2>Repair the sequence</h2>
+<p>Move the work so each milestone follows its predecessor with a realistic gap.</p>
+<table>
+<thead>
+<tr><th>Day</th><th>Milestone</th><th>Gap before the next</th></tr>
+</thead>
+<tbody>
+<tr><td>Mon</td><td>Kick-off</td><td>none</td></tr>
+<tr><td>Tue</td><td>Data owner sign-off requested</td><td>one working day</td></tr>
+<tr><td>Wed</td><td>Sample data access granted</td><td>same day</td></tr>
+<tr><td>Thu</td><td>Evaluation starts</td><td>three working days</td></tr>
+<tr><td>Next Tue</td><td>Evaluation results shared</td><td>one working day</td></tr>
+<tr><td>Next Wed</td><td>Decision meeting</td><td>none</td></tr>
+</tbody>
+</table>
+<p>The plan now runs eight working days instead of five. That is the honest length, and the coordinator can show the sponsor why.</p>
+<h2>A slip-recovery rule</h2>
+<p>Dependencies tell you what breaks. A recovery rule tells you what to do. Write one line per critical dependency, naming the fallback and who decides.</p>
+<ul>
+<li>If data access slips by more than a day, the test owner runs the reduced set of ten checks that need no sample data, and the coordinator tells the sponsor the same day.</li>
+<li>If evaluation results are late, the decision meeting moves rather than proceeding on partial results, and the programme lead records who agreed to the move.</li>
+<li>If sign-off is refused, the plan stops at that row until the data owner states what would change their answer.</li>
+</ul>
+<h2>Check your own plan</h2>
+<p>Pass conditions you can apply to any plan:</p>
+<ul>
+<li>Every milestone with a predecessor has that predecessor named, and no milestone falls on or before its predecessor's date.</li>
+<li>Each critical dependency has a fallback sentence and a named decider.</li>
+<li>A reader who sees only the table can say what happens if the earliest slipping milestone is delayed by two days.</li>
+</ul>
+<h2>Second reading</h2>
+<p>Hand the original flat list to a colleague who has not seen this page and ask them to find the problem in two minutes. If they spot the Wednesday and Thursday clash, the dependency column is working as a prompt. If they do not, make the "needs first" column part of your standard template, so the check becomes routine.</p>
+</article></main>
+</body>
+</html>
