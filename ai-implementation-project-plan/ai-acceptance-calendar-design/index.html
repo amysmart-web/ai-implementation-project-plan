@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Acceptance Calendar Design: Protect Retest Time</title>
+<meta name="description" content="Use a fictional case and a acceptance calendar card to review acceptance calendar. Compare expected and observed evidence.">
+<link rel="canonical" href="https://ai-implementation-project-plan.onrender.com/ai-acceptance-calendar-design/">
+<style>
+:root{color-scheme:light;--text:#17242b;--muted:#42555d;--primary:#134c51;--paper:#fbfcfa;--line:#cbd9d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1.04rem/1.65 system-ui,sans-serif}
+article{max-width:48rem;margin:auto;padding:3rem clamp(1.15rem,4vw,2.7rem)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.55rem);margin:0 0 .4em}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:1.6em 0 .45em}
+h1+p{color:var(--muted);font-size:.92em}
+a{color:var(--primary);text-underline-offset:.18em}
+ol,ul{padding-left:1.45em}li{margin-bottom:.55em}
+table{width:100%;border-collapse:collapse;font-size:.92em;margin:1.3em 0}
+th,td{text-align:left;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:#e8f2ed}code,pre{font:0.91rem/1.5 ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #8a5516;outline-offset:3px}
+@media(max-width:370px){article{padding-inline:.75rem}th,td{padding:.35rem}}
+
+.hero{background:#e8f2ed;border:1px solid var(--line);border-radius:1rem;padding:clamp(1.05rem,3vw,2rem)}
+.hero p:last-child{margin-bottom:0}
+.panel{padding:.1rem clamp(.8rem,2vw,1.3rem) 1rem;margin:2rem 0;border-radius:.75rem}
+.takeaways{border:1px solid var(--line);border-inline-start:.35rem solid var(--primary);background:#eff6f3}
+.action{border:1px solid var(--line);background:#e2eeed}
+.panel h2{margin-top:1rem}
+thead th{border-bottom:2px solid var(--primary)}
+</style>
+</head>
+<body>
+<main><article>
+<header class="hero">
+<h1>AI Acceptance Calendar Design: Protect Retest Time</h1>
+<p>Published by <a href="https://paloren.ai">Paloren</a></p>
+<p>Design an acceptance calendar around evidence windows, available decision makers and the last day a pilot can make a change.</p>
+<p>For acceptance calendar, see <a href="https://paloren.ai">its AI strategy work</a> from Paloren.</p>
+</header>
+<h2>Prepare the acceptance calendar card</h2>
+<p>The acceptance coordinator owns this specification for a pilot whose last replay must finish before release. Begin with a blank acceptance calendar card. Define the inputs for a review slot after the evidence pack is ready. Add a decision for a failed check discovered after the last reviewer slot in the acceptance calendar card. Ask the acceptance coordinator to mark the exclusions for a pilot whose last replay must finish before release.</p>
+<p>Design around the point where a reviewer can see a complete pack. Exclude changes accepted in a different pilot or market unless the calendar explicitly supplies that evidence.</p>
+<p>Put evidence collection, acceptance and release on separate calendar entries. If a team books a release before the sponsor has a complete evidence pack, record a hold rule the release operator can act on. Include one retest window in the planning cut. When it slips, note which evidence is still current and which must be gathered again because the release moved.</p>
+<h2>Compare the two cases</h2>
+<p>For a pilot whose last replay must finish before release, compare both fictional outcomes in the acceptance calendar card. Check what changed for a failed check discovered after the last reviewer slot.</p>
+<table>
+<thead>
+<tr><th>Fictional case</th><th>Expected evidence</th><th>Observed evidence</th></tr>
+</thead>
+<tbody>
+<tr><td>A review slot after the evidence pack is ready</td><td>The coordinator records the evidence cutoff and schedules the decision while the owner is available.</td><td>The test run closes Tuesday and the owner has a review slot on Thursday with a day left for corrections.</td></tr>
+<tr><td>A failed check discovered after the last reviewer slot</td><td>The calendar moves the decision or records an explicit hold. It keeps the failed check assigned for retest.</td><td>The release remains scheduled for Friday even though evidence review is now Monday.</td></tr>
+</tbody>
+</table>
+<p>Late evidence blocks the current release decision. A booked date alone offers no authority to proceed.</p>
+<section class="panel takeaways">
+<h2>What the acceptance coordinator should check</h2>
+<ul>
+<li><strong>Confirm the input.</strong> Show how a review slot after the evidence pack is ready reached the acceptance coordinator. In the acceptance calendar card, attach the initial record for a pilot whose last replay must finish before release.</li>
+<li><strong>Identify the trigger.</strong> For a failed check discovered after the last reviewer slot, mark what changed in the acceptance calendar card. Have the acceptance coordinator verify the trigger against a pilot whose last replay must finish before release.</li>
+<li><strong>Set the follow-up.</strong> Ask the acceptance coordinator who will supply a replacement decision slot after the retest. Set the next review in the acceptance calendar card and record the disposition of a failed check discovered after the last reviewer slot beside the evidence.</li>
+</ul>
+<p>Reopen a failed check discovered after the last reviewer slot from the acceptance calendar card. Before a pilot whose last replay must finish before release changes, have the acceptance coordinator retrieve the result for a review slot after the evidence pack is ready. For the open case, use a replacement decision slot after the retest to decide whether a failed check discovered after the last reviewer slot needs another replay. Keep the earlier acceptance calendar card entry beside its replay. Give the acceptance coordinator both decisions for a pilot whose last replay must finish before release.</p>
+<p>The acceptance coordinator needs a replacement decision slot after the retest. Separate the release reservation from acceptance. Tell affected test owners which dates move and which evidence remains valid.</p>
+</section>
+<section class="panel action">
+<h2>Try the next scenario</h2>
+<p>Walk the calendar backwards from the proposed decision. Reserve time for one failed test to be corrected and replayed, then ask the owner what happens if that slot is missed.</p>
+</section>
+</article></main>
+</body>
+</html>

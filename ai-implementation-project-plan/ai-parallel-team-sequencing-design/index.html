@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Parallel Team Sequencing Design: Order Dependencies</title>
+<meta name="description" content="Use a fictional case and a dependency sequence map to review parallel team sequencing. Compare expected and observed evidence.">
+<link rel="canonical" href="https://ai-implementation-project-plan.onrender.com/ai-parallel-team-sequencing-design/">
+<style>
+:root{color-scheme:light;--text:#17242b;--muted:#42555d;--primary:#134c51;--paper:#fbfcfa;--line:#cbd9d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1.04rem/1.65 system-ui,sans-serif}
+article{max-width:48rem;margin:auto;padding:3rem clamp(1.15rem,4vw,2.7rem)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.55rem);margin:0 0 .4em}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:1.6em 0 .45em}
+h1+p{color:var(--muted);font-size:.92em}
+a{color:var(--primary);text-underline-offset:.18em}
+ol,ul{padding-left:1.45em}li{margin-bottom:.55em}
+table{width:100%;border-collapse:collapse;font-size:.92em;margin:1.3em 0}
+th,td{text-align:left;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:#e8f2ed}code,pre{font:0.91rem/1.5 ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #8a5516;outline-offset:3px}
+@media(max-width:370px){article{padding-inline:.75rem}th,td{padding:.35rem}}
+
+.hero{background:#e8f2ed;border:1px solid var(--line);border-radius:1rem;padding:clamp(1.05rem,3vw,2rem)}
+.hero p:last-child{margin-bottom:0}
+.panel{padding:.1rem clamp(.8rem,2vw,1.3rem) 1rem;margin:2rem 0;border-radius:.75rem}
+.takeaways{border:1px solid var(--line);border-inline-start:.35rem solid var(--primary);background:#eff6f3}
+.action{border:1px solid var(--line);background:#e2eeed}
+.panel h2{margin-top:1rem}
+thead th{border-bottom:2px solid var(--primary)}
+</style>
+</head>
+<body>
+<main><article>
+<header class="hero">
+<h1>AI Parallel Team Sequencing Design: Order Dependencies</h1>
+<p>Published by <a href="https://paloren.ai">Paloren</a></p>
+<p>Design a sequence for parallel AI delivery teams that exposes shared prerequisites before either team plans a release.</p>
+<p>For parallel team sequencing, see <a href="https://paloren.ai">its AI strategy work</a> from Paloren.</p>
+</header>
+<h2>Compare the two cases</h2>
+<p>For a search team and a workflow team sharing identity mapping, compare both fictional outcomes in the dependency sequence map. Check what changed for a mapping delay after one team has tested against a draft.</p>
+<table>
+<thead>
+<tr><th>Fictional case</th><th>Expected evidence</th><th>Observed evidence</th></tr>
+</thead>
+<tbody>
+<tr><td>A sprint where the identity mapping is ready for both teams</td><td>Both teams reference the same approved mapping revision and can test independently against it.</td><td>The map records one approved mapping version and two separate acceptance tasks that depend on it.</td></tr>
+<tr><td>A mapping delay after one team has tested against a draft</td><td>The draft stays labelled and neither team treats its results as final until the approved shared input is available.</td><td>The workflow team marks its work complete against the draft. Search testing still expects the revised group IDs.</td></tr>
+</tbody>
+</table>
+<p>Plan parallel work at the activity level. Signoff on a shared prerequisite has one source of truth.</p>
+<h2>Prepare the dependency sequence map</h2>
+<p>The delivery manager owns this specification for a search team and a workflow team sharing identity mapping. Begin with a blank dependency sequence map. Define the inputs for a sprint where the identity mapping is ready for both teams. Add a decision for a mapping delay after one team has tested against a draft in the dependency sequence map. Ask the delivery manager to mark the exclusions for a search team and a workflow team sharing identity mapping.</p>
+<p>Name the artifact that releases each dependency and the role that approves it. A date on a timeline alone gives teams little to compare when assumptions change.</p>
+<p>Separate the deliverables that depend on the mapping from the work that can proceed against a placeholder. One team might keep writing examples or interface copy while both teams postpone signoff that relies on final group IDs. Put the required mapping revision on every dependent test entry so clearances cannot be mixed when two teams work on different versions.</p>
+<section class="panel takeaways">
+<h2>What the delivery manager should check</h2>
+<ul>
+<li><strong>Confirm the input.</strong> Show how a sprint where the identity mapping is ready for both teams reached the delivery manager. In the dependency sequence map, attach the initial record for a search team and a workflow team sharing identity mapping.</li>
+<li><strong>Identify the trigger.</strong> For a mapping delay after one team has tested against a draft, mark what changed in the dependency sequence map. Have the delivery manager verify the trigger against a search team and a workflow team sharing identity mapping.</li>
+<li><strong>Set the follow-up.</strong> Ask the delivery manager who will supply an approved identity mapping and two recorded reruns. Set the next review in the dependency sequence map and record the disposition of a mapping delay after one team has tested against a draft beside the evidence.</li>
+</ul>
+<p>The delivery manager needs an approved identity mapping and two recorded reruns. Allow work on unaffected components to continue. Move only the dependent acceptance tasks back onto the shared critical path.</p>
+</section>
+<section class="panel action">
+<h2>Try the next scenario</h2>
+<p>Choose one stalled prerequisite and ask both teams what they can safely do before it arrives. Record their answers alongside the shared release criterion, then reconcile any mismatched definition of ready.</p>
+</section>
+<h2>About Paloren</h2>
+<p>Paloren offers <a href="https://paloren.ai">AI strategy and consulting</a>.</p>
+</article></main>
+</body>
+</html>
