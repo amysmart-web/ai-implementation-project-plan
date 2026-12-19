@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Feature Retirement Plan Design: Keep Older Drafts</title>
+<meta name="description" content="Use a fictional case and a feature retirement plan card to review feature retirement plan. Compare expected and observed evidence.">
+<link rel="canonical" href="https://ai-implementation-project-plan.onrender.com/ai-feature-retirement-plan-design/">
+<style>
+:root{color-scheme:light;--text:#17242b;--muted:#42555d;--primary:#134c51;--paper:#fbfcfa;--line:#cbd9d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1.04rem/1.65 system-ui,sans-serif}
+article{max-width:48rem;margin:auto;padding:3rem clamp(1.15rem,4vw,2.7rem)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.55rem);margin:0 0 .4em}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:1.6em 0 .45em}
+h1+p{color:var(--muted);font-size:.92em}
+a{color:var(--primary);text-underline-offset:.18em}
+ol,ul{padding-left:1.45em}li{margin-bottom:.55em}
+table{width:100%;border-collapse:collapse;font-size:.92em;margin:1.3em 0}
+th,td{text-align:left;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:#e8f2ed}code,pre{font:0.91rem/1.5 ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #8a5516;outline-offset:3px}
+@media(max-width:370px){article{padding-inline:.75rem}th,td{padding:.35rem}}
+
+.hero{background:#e8f2ed;border:1px solid var(--line);border-radius:1rem;padding:clamp(1.05rem,3vw,2rem)}
+.hero p:last-child{margin-bottom:0}
+.panel{padding:.1rem clamp(.8rem,2vw,1.3rem) 1rem;margin:2rem 0;border-radius:.75rem}
+.takeaways{border:1px solid var(--line);border-inline-start:.35rem solid var(--primary);background:#eff6f3}
+.action{border:1px solid var(--line);background:#e2eeed}
+.panel h2{margin-top:1rem}
+thead th{border-bottom:2px solid var(--primary)}
+</style>
+</head>
+<body>
+<main><article>
+<header class="hero">
+<h1>AI Feature Retirement Plan Design: Keep Older Drafts</h1>
+<p>Published by <a href="https://paloren.ai">Paloren</a></p>
+<p>Design retirement of an AI feature so current dependencies, user notice and a rollback decision are clear before access is removed.</p>
+<p>For feature retirement plan, see <a href="https://paloren.ai">its AI strategy work</a> from Paloren.</p>
+</header>
+<h2>Prepare the feature retirement plan card</h2>
+<p>The feature lifecycle owner owns this specification for a draft suggestion feature being withdrawn from a pilot. Begin with a blank feature retirement plan card. Define the inputs for a pilot group with no open work that depends on suggestions. Add a decision for a group with outstanding drafts that rely on the previous interface in the feature retirement plan card. Ask the feature lifecycle owner to mark the exclusions for a draft suggestion feature being withdrawn from a pilot.</p>
+<p>Inventory feature dependencies and user-facing references before scheduling the retirement. Keep unrelated configuration changes outside the test window.</p>
+<p>Inventory saved work that depends on the feature before disabling it. Assign separate dispositions for completing open drafts and making old examples readable after retirement. The team should know which action would reverse the change if the rehearsal reveals a group that cannot finish or retrieve its work.</p>
+<h2>Compare the two cases</h2>
+<p>For a draft suggestion feature being withdrawn from a pilot, compare both fictional outcomes in the feature retirement plan card. Check what changed for a group with outstanding drafts that rely on the previous interface.</p>
+<table>
+<thead>
+<tr><th>Fictional case</th><th>Expected evidence</th><th>Observed evidence</th></tr>
+</thead>
+<tbody>
+<tr><td>A pilot group with no open work that depends on suggestions</td><td>The owner confirms users have been informed and the manual drafting route is available before disabling the feature.</td><td>The rehearsal shows the toggle off and new drafts can still be started manually.</td></tr>
+<tr><td>A group with outstanding drafts that rely on the previous interface</td><td>The owner records how users will finish, export or retain their drafts before feature access goes away.</td><td>The planned change disables the feature and makes previously saved suggestions unreadable in the staging copy.</td></tr>
+</tbody>
+</table>
+<p>A clean test with an empty queue is necessary but too narrow. Include existing drafts to see the effect on work already underway.</p>
+<section class="panel takeaways">
+<h2>What the feature lifecycle owner should check</h2>
+<ul>
+<li><strong>Confirm the input.</strong> Show how a pilot group with no open work that depends on suggestions reached the feature lifecycle owner. In the feature retirement plan card, attach the initial record for a draft suggestion feature being withdrawn from a pilot.</li>
+<li><strong>Identify the trigger.</strong> For a group with outstanding drafts that rely on the previous interface, mark what changed in the feature retirement plan card. Have the feature lifecycle owner verify the trigger against a draft suggestion feature being withdrawn from a pilot.</li>
+<li><strong>Set the follow-up.</strong> Ask the feature lifecycle owner who will supply evidence that affected drafts can be accessed or a documented exception decision. Set the next review in the feature retirement plan card and record the disposition of a group with outstanding drafts that rely on the previous interface beside the evidence.</li>
+</ul>
+<p>Reopen a group with outstanding drafts that rely on the previous interface from the feature retirement plan card. Before a draft suggestion feature being withdrawn from a pilot changes, have the feature lifecycle owner retrieve the result for a pilot group with no open work that depends on suggestions. For the open case, use evidence that affected drafts can be accessed or a documented exception decision to decide whether a group with outstanding drafts that rely on the previous interface needs another replay. Keep the earlier feature retirement plan card entry beside its replay. Give the feature lifecycle owner both decisions for a draft suggestion feature being withdrawn from a pilot.</p>
+<p>The feature lifecycle owner needs evidence that affected drafts can be accessed or a documented exception decision. Separate disabling new suggestions from preserving old content. Record who decides whether to delay or roll back the retirement.</p>
+</section>
+<section class="panel action">
+<h2>Try the next scenario</h2>
+<p>Give a representative operator a saved draft from before retirement and a new request afterward. Ask them to finish both tasks and identify anything they can no longer reach.</p>
+</section>
+</article></main>
+</body>
+</html>
